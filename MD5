@@ -1,0 +1,13 @@
+51414a4ec7658631d6671ecb1e92492c *DESCRIPTION
+8d2d3d7ef1f00a6c502fbd444224d38d *NAMESPACE
+bff37027de639877aae8b2bd4d8fff24 *NEWS.md
+1ad5af5d5ccf933856f0183ef1615a82 *R/stddiff_spark.R
+71b065db0518e65bbe3a5ab14a39ec41 *README.md
+7715a7dfc78c60c01995ce192f64e362 *man/check_binary_group.Rd
+aaff1327866cee9c4141cb9d4f8a632a *man/spark_to_r_type.Rd
+926afcc0f3657c577852ca204be3eccc *man/stddiff.binary.Rd
+2c3a85f6be2e2d4829235d11c0e4c2c9 *man/stddiff.category.Rd
+36b167c01f99336e98f532a3a5beb4ff *man/stddiff.numeric.Rd
+e4eb430bd536104032e57d88cf57efd5 *man/validate_stddiff_inputs.Rd
+1d492b7d51f7b9098050d0225ec29636 *tests/testthat.R
+4d56dfd04a139e4b57700e621bc6274e *tests/testthat/test_stddiff_spark.R
